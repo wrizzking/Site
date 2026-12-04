@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chișinău — Capitala Republicii Moldova</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="preconnect" href="https://visit.chisinau.md" crossorigin>
+  <link rel="preconnect" href="https://www.openstreetmap.org" crossorigin>
+  <link rel="dns-prefetch" href="https://thumbs.dreamstime.com">
+  <link rel="dns-prefetch" href="https://api.g0.md">
+  <link rel="dns-prefetch" href="https://encrypted-tbn0.gstatic.com">
+  <link rel="dns-prefetch" href="https://ro.m.wikipedia.org">
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 1rem/1.7 "Segoe UI", Arial, Helvetica, sans-serif; margin: 0; background: #f0f2f5; color: #2b2b2b; }
+    #header { position: relative; background: linear-gradient(135deg, #0b6e99 0%, #0080c0 60%, #1fa2d6 100%); padding: 2em 1em; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
+    h1 { font-size: 2.4rem; margin: 0; color: #ffd166; letter-spacing: 0.5px; text-shadow: 1px 2px 4px rgba(0,0,0,0.35); }
+    #header .subtitle { color: #eaf6ff; margin: 0.4em 0 0 0; font-size: 1rem; font-style: italic; }
+    #layout { display: flex; flex-wrap: wrap; gap: 1.5em; padding: 1.5em; max-width: 90rem; margin: 0 auto; align-items: flex-start; }
+    #sidebar { flex: 0 0 20%; min-width: 12rem; border: 1px solid #d8dde3; padding: 1em; background: #fff; border-radius: 8px; }
+    #content { flex: 1 1 60%; min-width: 18rem; padding: 1.6em; border: 1px solid #d8dde3; background: #fff; border-radius: 8px; }
+  </style>
+  <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css"></noscript>
+  <script src="lang.js" defer></script>
+</head>
+<body>
+  <div id="header">
+    <div class="lang-switcher" role="group" aria-label="Language selector">
+      <button type="button" class="lang-btn active" data-lang="ro" aria-pressed="true">RO</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+    </div>
+
+    <h1 data-i18n="site.title">Chișinău</h1>
+    <p class="subtitle" data-i18n="site.subtitle">Capitala Republicii Moldova · „Orașul din piatră albă"</p>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#acasa" data-i18n="nav.home">Acasă</a>
+      <a href="#despre-noi" data-i18n="nav.about">Despre noi</a>
+      <a href="#servicii" data-i18n="nav.services">Servicii</a>
+      <a href="#contacte" data-i18n="nav.contact">Contacte</a>
+    </nav>
+  </div>
+
+  <div id="layout">
+    <div id="sidebar">
+      <p><a href="#despre" data-i18n="side.about">Despre oraș</a></p>
+      <p><a href="#istorie" data-i18n="side.history">Istorie</a></p>
+      <p><a href="#geografie" data-i18n="side.geo">Geografie</a></p>
+      <p><a href="#populatie" data-i18n="side.pop">Populație</a></p>
+      <p><a href="#economie" data-i18n="side.econ">Economie și transport</a></p>
+      <p><a href="#cultura" data-i18n="side.culture">Cultură și viață urbană</a></p>
+      <p><a href="#monumente" data-i18n="side.monuments">Monumente</a></p>
+      <p><a href="#harta" data-i18n="side.map">Hartă interactivă</a></p>
+      <p><a href="#video" data-i18n="side.video">Video despre Chișinău</a></p>
+      <p><a href="#resursa" data-i18n="side.external">Resursă externă (meteo)</a></p>
+      <p><a href="#galerie" data-i18n="side.gallery">Galerie foto</a></p>
+      <p><a href="login.html" rel="prefetch" data-i18n="side.account"><strong>→ Contul meu</strong></a></p>
+    </div>
+
+    <div id="content">
+      <section id="acasa">
+        <h2 data-i18n="home.title">Bine ați venit pe Portalul Informativ Chișinău</h2>
+        <p data-i18n="home.intro">
+          Acest portal informativ vă oferă cele mai importante date despre capitala Republicii Moldova —
+          istorie, geografie, cultură, monumente și resurse utile, toate într-un singur loc.
+        </p>
+      </section>
+
+      <section id="despre-noi">
+        <h2 data-i18n="aboutus.title">Despre noi</h2>
+        <p data-i18n="aboutus.text">
+          Portalul Informativ Chișinău este un proiect dedicat promovării capitalei Republicii Moldova.
+          Misiunea noastră este să oferim informații corecte, actualizate și ușor accesibile despre oraș,
+          pentru localnici, turiști și toți cei interesați de Chișinău.
+        </p>
+      </section>
+
+      <section id="servicii">
+        <h2 data-i18n="services.title">Servicii</h2>
+        <ul>
+          <li data-i18n="services.item1">Ghid turistic al orașului Chișinău</li>
+          <li data-i18n="services.item2">Informații despre transportul public</li>
+          <li data-i18n="services.item3">Hartă interactivă și resurse externe</li>
+          <li data-i18n="services.item4">Galerie foto și materiale video</li>
+        </ul>
+      </section>
+
+      <section id="contacte">
+        <h2 data-i18n="contact.title">Contacte</h2>
+        <p data-i18n="contact.text">
+          Pentru întrebări și sugestii, ne puteți contacta la adresa de e-mail
+          <strong>contact@portal-chisinau.md</strong> sau prin intermediul formularului
+          de pe pagina de autentificare.
+        </p>
+      </section>
+
+      <h2 id="despre" data-i18n="about.title">Despre Chișinău</h2>
+      <p data-i18n="about.p1">
+        <strong>Chișinău</strong> este capitala și cel mai mare oraș al Republicii
+        Moldova, principalul centru politic, economic, cultural și științific al
+        țării. Așezat pe cursul râului <strong>Bîc</strong>, în inima Moldovei,
+        orașul impresionează prin verdeața abundentă, prin parcurile sale întinse
+        și prin arhitectura care îmbină clădiri istorice cu zone moderne — de unde
+        și porecla <strong>„orașul din piatră albă"</strong>.
+      </p>
+      <p data-i18n="about.p2">
+        Cu o atmosferă vibrantă și primitoare, Chișinăul este un important nod
+        de transport, găzduind <strong>aeroportul internațional</strong> și fiind
+        legat prin drumuri și căi feroviare de toate regiunile țării. Este un oraș
+        în care istoria se întâlnește cu prezentul la fiecare pas: de la bulevardele
+        largi și clădirile de patrimoniu, până la cafenelele moderne și centrele
+        comerciale care animă viața urbană.
+      </p>
+      <p data-i18n="about.p3">
+        Chișinăul este împărțit în <strong>cinci sectoare</strong> — Centru,
+        Buiucani, Râșcani, Botanica și Ciocana — fiecare cu propria personalitate
+        și cu obiective de interes distincte. Indiferent dacă vizitezi orașul
+        pentru afaceri, studiu sau turism, vei descoperi o capitală primitoare,
+        cu o identitate puternică și cu un ritm de viață care îmbină liniștea
+        parcurilor cu energia centrului urban.
+      </p>
+
+      <img
+        class="content-img"
+        src="https://thumbs.dreamstime.com/b/vedere-panoramic-chisinau-la-porile-oraului-capital-capitala-republicii-moldova-arhitectur-comunist-veche-74818101.jpg"
+        alt="Vedere panoramică a Chișinăului"
+        loading="lazy"
+        decoding="async"
+      >
+
+      <h2 id="istorie" data-i18n="history.title">Istorie</h2>
+      <p data-i18n="history.p1">
+        Chișinăul este atestat documentar pentru prima dată în anul
+        <strong>1436</strong>, fiind menționat ca așezare rurală. De-a lungul
+        secolelor, orașul a trecut prin stăpâniri diferite — <strong>otomană,
+        țaristă și română</strong> — fiecare lăsându-și amprenta asupra
+        arhitecturii și culturii locale. Aceste influențe se regăsesc și astăzi
+        în clădirile din centrul istoric, în bisericile vechi și în structura
+        urbană a orașului.
+      </p>
+      <p data-i18n="history.p2">
+        În secolul al XIX-lea, Chișinăul cunoaște o dezvoltare rapidă, devenind
+        un <strong>centru comercial și administrativ important al Basarabiei</strong>.
+        Se construiesc școli, spitale, instituții culturale și se amenajează
+        primele parcuri publice, care dau orașului un aspect european. În această
+        perioadă se conturează și rețeaua de străzi care structurează și azi
+        centrul Chișinăului.
+      </p>
+      <p data-i18n="history.p3">
+        După <strong>1991</strong>, odată cu independența Republicii Moldova,
+        Chișinăul devine capitala noului stat și își continuă evoluția ca
+        principal pol de dezvoltare al țării. În ultimele decenii, orașul a
+        cunoscut o modernizare accelerată: s-au deschis centre comerciale,
+        s-au reabilitat parcuri și s-au construit noi cartiere rezidențiale,
+        păstrându-se totuși legătura cu trecutul istoric.
+      </p>
+
+      <img
+        class="content-img"
+        src="https://visit.chisinau.md/wp-content/uploads/2021/09/DJI_0026bb-1-1.jpg"
+        alt="Clădiri istorice din centrul Chișinăului"
+        loading="lazy"
+        decoding="async"
+      >
+
+      <h2 id="geografie" data-i18n="geo.title">Geografie</h2>
+      <p data-i18n="geo.p1">
+        Chișinăul este situat în <strong>centrul Republicii Moldova</strong>, pe
+        cursul râului <strong>Bîc</strong>, la o altitudine medie de aproximativ
+        <strong>85 m</strong> deasupra nivelului mării. Orașul se întinde pe o
+        suprafață de circa <strong>120 km²</strong> și este înconjurat de dealuri
+        line și vii, care îi conferă un peisaj pitoresc în orice anotimp.
+      </p>
+      <p data-i18n="geo.p2">
+        Relieful este unul deluros, caracteristic zonei centrale a Moldovei, iar
+        clima este <strong>temperat-continentală</strong>, cu veri calde și ierni
+        relativ blânde. Temperaturile medii vara ajung la <strong>+22 °C</strong>,
+        iar iarna coboară în jurul valorii de <strong>-3 °C</strong>. Precipitațiile
+        sunt moderate, cu un maxim în lunile de vară, ceea ce favorizează
+        vegetația bogată și numeroasele spații verzi din oraș.
+      </p>
+      <ul>
+        <li data-i18n="geo.li1"><strong>Altitudine:</strong> ~85 m deasupra nivelului mării</li>
+        <li data-i18n="geo.li2"><strong>Râu:</strong> Bîc</li>
+        <li data-i18n="geo.li3"><strong>Suprafață:</strong> ~120 km²</li>
+        <li data-i18n="geo.li4"><strong>Climă:</strong> temperat-continentală</li>
+        <li data-i18n="geo.li5"><strong>Cod poștal:</strong> MD-2000</li>
+        <li data-i18n="geo.li6"><strong>Prefix telefonic:</strong> +373 22</li>
+      </ul>
+
+      <img
+        class="content-img"
+        src="https://api.g0.md/storage/v1/object/public/vendor-photos/vendors/session-prep/ChIJU3eDf6d-yUARg4-KDEkAvA4/p5.jpg"
+        alt="Parcul Valea Trandafirilor sau râul Bîc"
+        loading="lazy"
+        decoding="async"
+      >
+
+      <h2 id="populatie" data-i18n="pop.title">Populație și administrație</h2>
+      <p data-i18n="pop.p1">
+        Chișinăul numără aproximativ <strong>700.000 de locuitori</strong> în
+        limitele orașului, iar împreună cu localitățile din municipiu depășește
+        <strong>800.000</strong>. Este cel mai populat oraș din țară și
+        concentrează o mare parte din activitatea economică și culturală a
+        Republicii Moldova. Populația este diversă din punct de vedere etnic și
+        lingvistic, ceea ce contribuie la atmosfera cosmopolită a capitalei.
+      </p>
+      <p data-i18n="pop.p2">
+        Administrația locală este asigurată de <strong>Primăria municipiului
+        Chișinău</strong>, condusă de un <strong>primar general ales</strong>.
+        Orașul este împărțit în cinci sectoare — Centru, Buiucani, Râșcani,
+        Botanica și Ciocana — fiecare cu propriile subdiviziuni administrative
+        și cu o rețea proprie de școli, spitale, parcuri și centre culturale.
+      </p>
+
+      <h2 id="economie" data-i18n="econ.title">Economie și transport</h2>
+      <p data-i18n="econ.p1">
+        Chișinăul este <strong>motorul economic al Republicii Moldova</strong>.
+        Aici își au sediul majoritatea băncilor, companiilor de telecomunicații,
+        firmelor de IT și instituțiilor financiare din țară. Capitala concentrează
+        o parte semnificativă din <strong>investițiile străine</strong> și din
+        comerțul cu amănuntul, fiind totodată un centru important pentru servicii,
+        educație și cercetare.
+      </p>
+      <p data-i18n="econ.p2">
+        Rețeaua de transport este bine dezvoltată: orașul este deservit de
+        <strong>Aeroportul Internațional Chișinău</strong>, de o gară feroviară
+        importantă și de autogări care leagă capitala de toate raioanele țării.
+        În interior, circulația se bazează pe o rețea extinsă de <strong>troleibuze,
+        autobuze și microbuze</strong>, iar în ultimii ani au apărut și servicii
+        moderne de transport alternativ, precum car-sharing-ul și bicicletele
+        publice.
+      </p>
+
+      <h2 id="cultura" data-i18n="culture.title">Cultură și viață urbană</h2>
+      <p data-i18n="culture.p1">
+        Viața culturală a Chișinăului este <strong>vibrantă și diversă</strong>.
+        Orașul găzduiește numeroase teatre, muzee, galerii de artă și săli de
+        concert, printre care se remarcă <strong>Teatrul Național de Operă și
+        Balet</strong>, <strong>Teatrul Național „Mihai Eminescu"</strong> și
+        <strong>Muzeul Național de Istorie a Moldovei</strong>. Pe parcursul
+        anului se organizează festivaluri, expoziții și evenimente culturale
+        care atrag atât localnici, cât și turiști.
+      </p>
+      <p data-i18n="culture.p2">
+        Parcurile sunt o parte esențială a identității orașului. <strong>Parcul
+        Ștefan cel Mare</strong>, cel mai vechi din Chișinău, și <strong>Parcul
+        Valea Trandafirilor</strong> oferă spații verzi generoase pentru plimbări,
+        recreere și activități în aer liber. Totodată, <strong>strada pietonală
+        Eugen Doga</strong> a devenit un loc preferat pentru cafenele, restaurante
+        și evenimente urbane, contribuind la atmosfera relaxată a centrului.
+      </p>
+      <p data-i18n="culture.p3">
+        Gastronomia locală îmbină tradițiile moldovenești cu influențe din
+        bucătăria europeană. În oraș se găsesc atât localuri tradiționale care
+        servesc <strong>mămăligă, sarmale și plăcinte</strong>, cât și restaurante
+        moderne cu specific internațional. Această diversitate culinară reflectă
+        deschiderea orașului către culturi și tendințe noi.
+      </p>
+
+      <h2 id="monumente" data-i18n="monuments.title">Monumente și obiective de interes</h2>
+      <p data-i18n="monuments.intro">
+        Chișinăul găzduiește numeroase obiective turistice și culturale care
+        merită descoperite. Printre cele mai cunoscute se numără:
+      </p>
+      <ul>
+        <li data-i18n="monuments.li1"><strong>Arcul de Triumf</strong> — simbol al orașului, în Piața Marii Adunări Naționale;</li>
+        <li data-i18n="monuments.li2"><strong>Catedrala Nașterea Domnului</strong> — principalul lăcaș de cult ortodox;</li>
+        <li data-i18n="monuments.li3"><strong>Parcul Ștefan cel Mare</strong> — cel mai vechi parc din Chișinău;</li>
+        <li data-i18n="monuments.li4"><strong>Teatrul Național de Operă și Balet</strong> — unul dintre cele mai importante instituții culturale ale țării;</li>
+        <li data-i18n="monuments.li5"><strong>Muzeul Național de Istorie a Moldovei</strong> — găzduit într-o clădire istorică din centrul orașului.</li>
+      </ul>
+
+      <div class="image-row">
+        <img
+          class="content-img"
+          src="https://visit.chisinau.md/wp-content/uploads/2023/04/arcul-de-triumf.jpg"
+          alt="Arcul de Triumf"
+          loading="lazy"
+          decoding="async"
+        >
+        <img
+          class="content-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsUdFTLN8CP7Wr4iYLbFulUprIkniJ-oFb1L97IPhktEaWpmS3kctQRz3M&s=10"
+          alt="Catedrala Nașterea Domnului"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+
+      <h2 id="harta" data-i18n="map.title">Hartă interactivă</h2>
+      <p data-i18n="map.text">
+        Mai jos puteți explora Chișinăul direct pe hartă. Harta este încărcată
+        într-un cadru interior (<code>&lt;iframe&gt;</code>) de la OpenStreetMap
+        și poate fi derulată și mărită. Puteți da click pe punctele de interes
+        pentru a afla mai multe.
+      </p>
+
+      <div class="embed embed--map">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=28.78%2C46.97%2C28.92%2C47.07&layer=mapnik&marker=47.0245%2C28.8322"
+          title="Harta orașului Chișinău (OpenStreetMap)"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="embed-caption" data-i18n="map.caption">
+        Harta Chișinăului — sursă: OpenStreetMap (openstreetmap.org)
+      </p>
+
+      <h2 id="video" data-i18n="video.title">Video despre Chișinău</h2>
+      <p data-i18n="video.text">
+        Un scurt videoclip de prezentare a capitalei, integrat direct în pagină.
+      </p>
+
+      <div class="embed embed--video">
+        <video
+          autoplay
+          muted
+          loop
+          controls
+          preload="metadata"
+          style="width: 100%; height: 100%; object-fit: cover; background: #000;">
+          <source src="video.mp4" type="video/mp4">
+          Browserul tău nu suportă tag-ul video.
+        </video>
+      </div>
+      <p class="embed-caption" data-i18n="video.caption">
+        Video de prezentare a orașului — sursă: Fișier local
+      </p>
+
+      <h2 id="resursa" data-i18n="external.title">Resursă externă: Wikipedia</h2>
+      <p data-i18n="external.text">
+        Pentru a afla mai multe detalii istorice și statistice despre capitală,
+        am integrat pagina oficială de Wikipedia a orașului Chișinău direct
+        într-un cadru interior (iframe).
+      </p>
+
+      <div class="embed embed--app" style="aspect-ratio: 4 / 3;">
+        <iframe
+          src="https://ro.m.wikipedia.org/wiki/Chi%C8%99in%C4%83u"
+          title="Pagina Wikipedia a orașului Chișinău"
+          loading="lazy"
+          style="background: white;">
+        </iframe>
+      </div>
+      <p class="embed-caption" data-i18n="external.caption">
+        Resursă externă — sursă: Wikipedia (ro.wikipedia.org)
+      </p>
+
+      <h2 id="galerie" data-i18n="gallery.title">Galerie foto</h2>
+      <p data-i18n="gallery.text">
+        Câteva imagini care surprind farmecul orașului: parcurile verzi, piața
+        centrală, clădirile culturale și străzile pietonale pline de viață.
+        Fiecare colț al Chișinăului spune o poveste — de la arhitectura
+        de patrimoniu până la spațiile moderne care animă capitala.
+      </p>
+
+      <div class="image-row">
+        <img
+          class="content-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVvU2Hk8B8QsW5V4eiIwFZ7Ku4iO7DrejU_KKcpE6A6A&s=10"
+          alt="Parcul Ștefan cel Mare"
+          loading="lazy"
+          decoding="async"
+        >
+        <img
+          class="content-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7FoUFjaQO9lfZO51HX6XI-VWmgwiOFK_SrrMclYbcnQ&s=10"
+          alt="Piața Marii Adunări Naționale"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+
+      <div class="image-row">
+        <img
+          class="content-img"
+          src="https://visit.chisinau.md/wp-content/uploads/2021/09/13-2.jpg"
+          alt="Teatrul de Operă și Balet"
+          loading="lazy"
+          decoding="async"
+        >
+        <img
+          class="content-img"
+          src="https://visit.chisinau.md/wp-content/uploads/2023/10/683927.webp"
+          alt="Strada pietonală Eugen Doga"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+
+      <div class="image-row">
+        <img
+          class="content-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgS44vmKilOw8ukPk4bysQUv9P0Vl7y4MrJ5NSrpNP4Zc3eEqMFZoBFW45&s=10"
+          alt="Imagine din Chișinău"
+          loading="lazy"
+          decoding="async"
+        >
+        <img
+          class="content-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJfZ3y3wG-td_5tugUEHKaYBHjUO3Ls-5p_i6gYDx3XdjcAOor1lLOuIc&s=10"
+          alt="Imagine din Chișinău"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    <span data-i18n="footer.text">&copy; 2026 — Municipiul Chișinău, Republica Moldova</span>
+  </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Înregistrare — Contul meu</title>
+  <link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="style.css"></noscript>
+  <link rel="prefetch" href="login.html">
+  <link rel="prefetch" href="index.html">
+</head>
+<body>
+  <div id="header">
+    <h1>Contul meu</h1>
+    <p class="subtitle">Creează un cont nou</p>
+  </div>
+
+  <div class="auth-wrapper">
+    <form class="auth-card" action="#" method="post" novalidate>
+      <h2>Înregistrare</h2>
+
+      <div class="form-group">
+        <label for="fullname">Nume și prenume *</label>
+        <input type="text" id="fullname" name="fullname"
+               placeholder="ex: Ion Popescu" required minlength="3"
+               autocomplete="name">
+      </div>
+
+      <div class="form-group">
+        <label for="email">Adresă de e-mail *</label>
+        <input type="email" id="email" name="email"
+               placeholder="ex: ion.popescu@email.com" required
+               autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="username">Nume de utilizator *</label>
+        <input type="text" id="username" name="username"
+               placeholder="ex: ion_popescu" required minlength="4"
+               maxlength="20" pattern="[A-Za-z0-9_]+"
+               autocomplete="username"
+               title="Doar litere, cifre și underscore (4–20 caractere)">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Parolă *</label>
+        <input type="password" id="password" name="password"
+               placeholder="Minim 8 caractere" required minlength="8"
+               autocomplete="new-password">
+      </div>
+
+      <div class="form-group">
+        <label for="confirm-password">Confirmă parola *</label>
+        <input type="password" id="confirm-password" name="confirm-password"
+               placeholder="Repetă parola" required minlength="8"
+               autocomplete="new-password">
+      </div>
+
+      <div class="form-group">
+        <label for="birthdate">Data nașterii <span class="optional">(opțional)</span></label>
+        <input type="date" id="birthdate" name="birthdate" autocomplete="bday">
+      </div>
+
+      <fieldset class="form-group radio-group">
+        <legend>Gen <span class="optional">(opțional)</span></legend>
+        <label class="radio-label"><input type="radio" name="gender" value="f"><span>Feminin</span></label>
+        <label class="radio-label"><input type="radio" name="gender" value="m"><span>Masculin</span></label>
+        <label class="radio-label"><input type="radio" name="gender" value="altul"><span>Altul / prefer să nu spun</span></label>
+      </fieldset>
+
+      <div class="form-group checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" name="terms" required>
+          <span>Accept <a href="#" class="inline-link">termenii și condițiile</a> *</span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Creează cont</button>
+
+      <p class="switch-link">
+        Ai deja un cont? <a href="login.html">Autentifică-te</a>
+      </p>
+
+      <p class="switch-link">
+        <a href="index.html">← Înapoi la site</a>
+      </p>
+    </form>
+  </div>
+
+  <div id="footer">
+    &copy; 2026 — Contul meu. Toate drepturile rezervate.
+  </div>
+</body>
+</html>
